@@ -1,0 +1,11 @@
+ID_Produto,Nome_Produto,Quantidade_Estoque,Preco_Unitario,Categoria
+101,Caneta Esferográfica,150,1.99,Escritório
+102,Caderno Universitário,80,15.50,Escritório
+103,Mouse sem Fio,45,89.90,Informática
+104,Teclado USB,30,120.75,Informática
+105,Garrafa Térmica,112,55.00,Cozinha
+106,Pote de Vidro,250,8.49,Cozinha
+107,Lâmpada LED,500,12.99,Casa
+108,Sabão em Pó,95,25.30,Limpeza
+109,Álcool em Gel,130,9.95,Saúde
+110,Creme Dental,180,4.25,Saúde

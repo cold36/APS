@@ -1,0 +1,2 @@
+#include <stdio.h> 
+void olaMundo(void){printf("Ola mundo");}void idadealtura(int idade, float altura){printf("altura: %2.f Idade: %d",altura,idade);}typedef struct {int tamanho;int circunferencia;}Circulo;int main(){Circulo c1; c1.tamanho = 1;}
